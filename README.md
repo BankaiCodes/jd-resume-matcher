@@ -2,7 +2,7 @@
 
 A small web app that compares a resume with a job description using an LLM (Google Gemini) and returns a match score, missing skills, rewritten bullets and likely interview questions.
 
-**Live app:** [ADD YOUR STREAMLIT LINK HERE]
+**Live app:** [https://jd-resume-matcher-tv4suyah5ygrbcjrktswws.streamlit.app/]
 
 ## How it works
 1. You paste a resume and a job description.
