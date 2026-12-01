@@ -15,12 +15,9 @@ A small web app that compares a resume with a job description using an LLM (Goog
 - **V2:** role, rules (never invent skills), exact JSON format, and one example.
 
 ### What I observed (fill in after you run the comparison)
-- What V1 got wrong: [YOUR NOTES]
-- What V2 fixed: [YOUR NOTES]
-- What I would improve: [YOUR NOTES]
-
-## Screenshots
-[ADD 2 SCREENSHOTS: results page and prompt comparison page]
+- What V1 got wrong: [Returned conversational text instead of valid JSON, breaking the parser; gave inconsistent scoring across runs]
+- What V2 fixed: [Enforced strict JSON output without markdown fences so the app parses reliably]
+- What I would improve: [Add semantic matching for synonyms & include few short examples for edge cases]
 
 ## Known limits
 - Uses a free API quota, so heavy use may hit rate limits.
