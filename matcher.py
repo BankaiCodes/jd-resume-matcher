@@ -4,7 +4,7 @@ import os
 from google import genai
 from google.genai import types
 
-MODEL = "gemini-2.5-flash"  # check Google AI Studio for a current free model name
+MODEL = "gemini-3.6-flash"  # check Google AI Studio for a current free model name
 
 
 def get_key():
